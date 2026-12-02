@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "physicsmod",
+  "version": "3.1.40",
+  "accessWidener" : "physicsmod.accesswidener",
+
+  "name": "Physics Mod",
+  "description": "Welcome to a more destructive Minecraft than you've ever seen before!",
+  "authors": [
+    "Haubna"
+  ],
+  "contact": {
+    "homepage": "https://minecraftphysicsmod.com/"
+  },
+
+  "license": "All rights reserved",
+  "icon": "assets/physicsmod/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.diebuddies.physics.ModExecutorClient"
+    ],
+    "server": [
+      "net.diebuddies.physics.ModExecutorServer"
+    ],
+    "modmenu": [
+      "net.diebuddies.compat.ModMenu"
+    ]
+  },
+  "mixins": [
+    "physicsmod.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.14.14",
+    "minecraft": ">=1.21",
+    "fabric-api": ">=0.75",
+    "java": ">=17"
+  },
+
+  "breaks": {
+    "entity_model_features": "<3",
+    "entity_texture_features": "<7"	,
+    "sodium": "<0.8.7"
+  }
+}
